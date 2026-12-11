@@ -378,6 +378,56 @@
   .force-row[data-dir="collega"] .force-word{letter-spacing:0.24em}
   .force-row[data-dir="collega"].in .force-word{letter-spacing:0.01em;transition:opacity .8s ease, letter-spacing .8s ease}
 
+  /* ---------- chapter 09: the project as territorial case study ---------- */
+  .case-study{background:var(--calce);color:var(--roccia);padding-block:110px 90px}
+  :root:not([data-theme="light"]) .case-study, :root[data-theme="dark"] .case-study{background:var(--calce);color:var(--roccia)}
+  .case-head{max-width:640px;margin:0 auto 70px;padding-inline:28px;text-align:center}
+  .case-eyebrow{
+    font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:0.14em;color:var(--bronzo);
+    margin-bottom:18px;
+  }
+  .case-title{font-family:"Oswald",sans-serif;font-weight:700;text-transform:uppercase;
+    font-size:clamp(1.8rem,4.8vw,2.9rem);letter-spacing:0.01em;line-height:1.1;}
+  .case-note{margin-top:18px;font-family:"IBM Plex Sans",sans-serif;font-size:13px;color:#5a584c;
+    max-width:48ch;margin-inline:auto;line-height:1.7;}
+  .case-chain{max-width:760px;margin:0 auto;padding-inline:28px}
+  .case-step{
+    display:grid;grid-template-columns:72px 1fr;gap:22px;align-items:start;
+    padding-block:30px;border-top:1px solid rgba(42,42,42,0.12);
+    opacity:0;transform:translateY(16px);transition:opacity .6s ease, transform .6s ease;
+  }
+  .case-step.in{opacity:1;transform:translateY(0)}
+  .case-step:first-child{border-top:none}
+  .case-step-n{
+    font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:0.08em;color:var(--bronzo);
+    padding-top:4px;
+  }
+  .case-step-label{
+    font-family:"Oswald",sans-serif;font-weight:600;text-transform:uppercase;
+    font-size:0.78rem;letter-spacing:0.1em;color:#8a6a3a;display:block;margin-bottom:8px;
+  }
+  .case-step-body{font-family:"IBM Plex Sans",sans-serif;font-size:1.02rem;line-height:1.65;color:#2d2c26}
+  .case-step-body b{color:var(--roccia)}
+  .case-step[data-step="after"]{
+    padding-block:46px 30px;
+  }
+  .case-step[data-step="after"] .case-step-body{
+    font-size:0.92rem;color:#6b685c;max-width:38ch;
+  }
+  .case-step[data-step="after"] .case-step-label{color:#6b685c}
+  .case-after-note{
+    grid-column:1 / -1;margin-top:10px;font-family:"IBM Plex Mono",monospace;font-size:11px;
+    color:#8f8c80;letter-spacing:0.02em;
+  }
+  .case-flag{
+    max-width:760px;margin:40px auto 0;padding:14px 20px;background:rgba(162,108,48,0.1);
+    border:1px solid rgba(162,108,48,0.3);border-radius:4px;font-family:"IBM Plex Mono",monospace;
+    font-size:11px;color:#8a6a3a;line-height:1.7;
+  }
+  @media (max-width:640px){
+    .case-step{grid-template-columns:48px 1fr;gap:14px}
+  }
+
   .force-detail{flex:1;min-width:220px}
   .force-domain{
     font-family:"IBM Plex Sans",sans-serif;font-weight:500;font-size:14.5px;color:var(--calce);
@@ -623,6 +673,55 @@
   </div>
 </section>
 
+<section class="case-study" id="caseStudySection">
+  <div class="case-head">
+    <span class="case-eyebrow">09 &middot; Il progetto come caso studio territoriale</span>
+    <h2 class="case-title">Monts progetta l&rsquo;utilizzo dell&rsquo;uomo.</h2>
+    <p class="case-note">Non un portfolio di opere. Una catena: il territorio pone una forza, la forza pone un problema, l&rsquo;intervento risponde &mdash; e poi si ritira.</p>
+  </div>
+
+  <div class="case-chain">
+    <div class="case-step" data-step="territorio">
+      <span class="case-step-n">01</span>
+      <div>
+        <span class="case-step-label">Territorio</span>
+        <p class="case-step-body"><b>[COMUNE DA VERIFICARE]</b>, versante a [QUOTA PLACEHOLDER] m. Un pendio abitato, attraversato da una strada comunale, sopra un nucleo di [N. PLACEHOLDER] case.</p>
+      </div>
+    </div>
+    <div class="case-step" data-step="forza">
+      <span class="case-step-n">02</span>
+      <div>
+        <span class="case-step-label">Forza &middot; Scende</span>
+        <p class="case-step-body">Il versante si muove dopo ogni stagione di piogge intense. Il terreno non tiene: la gravit&agrave; lavora pi&ugrave; in fretta della vegetazione che dovrebbe trattenerlo.</p>
+      </div>
+    </div>
+    <div class="case-step" data-step="problema">
+      <span class="case-step-n">03</span>
+      <div>
+        <span class="case-step-label">Problema</span>
+        <p class="case-step-body">La strada che collega il nucleo abitato alla valle &egrave; a rischio di interruzione. Non &egrave; un problema tecnico isolato: &egrave; un problema di chi vive l&agrave;, di come ci arriva, di cosa succede se non ci arriva.</p>
+      </div>
+    </div>
+    <div class="case-step" data-step="intervento">
+      <span class="case-step-n">04</span>
+      <div>
+        <span class="case-step-label">Intervento</span>
+        <p class="case-step-body">[DESCRIZIONE INTERVENTO DA VERIFICARE &mdash; es. consolidamento del versante, drenaggio profondo, opera di sostegno]. Progettato per restare sotto la linea dello sguardo: non un&rsquo;opera da mostrare, un&rsquo;opera da dimenticare una volta finita.</p>
+      </div>
+    </div>
+    <div class="case-step" data-step="after">
+      <span class="case-step-n">05</span>
+      <div>
+        <span class="case-step-label">Territorio, dopo</span>
+        <p class="case-step-body">Il versante regge. La strada resta. Il paesaggio non mostra cicatrici.</p>
+        <p class="case-after-note">L&rsquo;opera riuscita &egrave; quella che si vede meno.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="case-flag">PLACEHOLDER &mdash; caso studio non reale. In attesa di almeno un progetto Monts completo (luogo, forza, problema, intervento, dato prima/dopo) per sostituire questa catena con dati verificati (&sect;8, Asset richiesti).</div>
+</section>
+
 <script>
 (function(){
   var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -864,6 +963,20 @@
     forceRows.forEach(function(r){ fio.observe(r); });
   } else {
     forceRows.forEach(function(r){ r.classList.add('in'); });
+  }
+
+  var caseSteps = document.querySelectorAll('.case-step');
+  if (reduced) {
+    caseSteps.forEach(function(s){ s.classList.add('in'); });
+  } else if ('IntersectionObserver' in window) {
+    var cio = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting) { e.target.classList.add('in'); cio.unobserve(e.target); }
+      });
+    }, {threshold:0.35});
+    caseSteps.forEach(function(s){ cio.observe(s); });
+  } else {
+    caseSteps.forEach(function(s){ s.classList.add('in'); });
   }
 })();
 </script>
